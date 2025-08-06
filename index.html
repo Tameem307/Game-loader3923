@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Game Loader</title>
+  </head>
+  <body>
+    <script>
+      const win = window.open("about:blank", "_blank");
+      fetch("https://sites.google.com/view/nova-hacks/home")  // 🔁 Change to your game URL
+        .then(res => res.text())
+        .then(html => win.document.write(html));
+    </script>
+    <p>If the game didn’t open, please allow popups!</p>
+  </body>
+</html>
